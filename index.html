@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Barış Erçoban | Ekonomi ve finans</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+  <header>
+    <strong>Barış Erçoban</strong>
+    <nav aria-label="Sayfa bölümleri">
+      <a href="#projeler">Projeler</a>
+      <a href="#iletisim">İletişim</a>
+    <button type="button" id="tema" aria-pressed="false">Koyu tema kapalı</button>
+    </nav>
+  </header>
+  <main id="icerik" tabindex="-1">
+    <section class="hero" aria-labelledby="ad">
+      <div>
+        <p class="kicker">Bahçeşehir Üniversitesi · Ekonomi</p>
+        <h1 id="ad">Barış Erçoban</h1>
+        <p>Bir şirketin satışları artarken kâr marjı neden düşebilir? BAU’da ekonomi okurken bu tür soruların peşinden gidiyorum. Yatırım bankacılığı ve varlık yönetimine ilgimi Python hesapları ve Excel analizleriyle geliştiriyorum.</p>
+        <h2>İlgi alanlarım</h2>
+        <ul><li>Yatırım bankacılığı</li><li>Varlık yönetimi</li><li>Sermaye piyasaları</li></ul>
+      </div>
+      <figure>
+        <figcaption>Bir satışın anatomisi</figcaption>
+        <img src="marj.png" width="800" height="320" alt="100 TL satış gelirinin 80 TL’si alış maliyeti, 20 TL’si brüt kârdır.">
+        <p>Her 100 TL satışın 20 TL’si, diğer giderler düşülmeden önce kalan brüt kârdır.</p>
+      <div class="scenario">
+          <label for="maliyet">Maliyeti değiştir · Satış 100 TL</label>
+          <input type="range" id="maliyet" min="0" max="150" value="80">
+          <output for="maliyet" id="marj"></output>
+        </div>
+      </figure>
+    </section>
+    <section id="projeler">
+      <h2>Projelerim</h2>
+      <div class="cards">
+        <article>
+          <p class="kicker">Python</p>
+          <h3>Kâr marjı hesaplayıcı</h3>
+          <p>Alış ve satış fiyatından kârı ve satışa göre kâr yüzdesini hesaplayan ders projem. 80 TL’ye alıp 100 TL’ye sattığımda marj %20 çıkıyor.</p>
+          <details>
+            <summary>Marj ile maliyet üzerinden kâr oranını karşılaştır</summary>
+            <p>20 / 100 = %20 satış marjıdır. Aynı kârı alış maliyetine bölersek 20 / 80 = %25 elde ederiz. Fark, paydanın değişmesinden gelir.</p>
+          </details>
+          <a href="https://github.com/BarisErcoban/GEP1316-Odev3-Python-Hesaplayici">Python projesini GitHub’da incele</a>
+        </article>
+        <article>
+          <p class="kicker">Excel</p>
+          <h3>Satış ve finansal analiz</h3>
+          <p>Satış kayıtlarını koşullu toplam ve ortalamalarla karşılaştırdığım çalışma. Ürün gruplarını ayrı değerlendirmek, toplam cironun arkasındaki farkları görmemi sağlıyor.</p>
+        </article>
+      </div>
+    </section>
+    <section id="iletisim">
+      <h2>İletişim</h2><p>Doğrulamayı denemek için örnek bir e-posta ve kısa bir mesaj yaz. Bilgiler yalnızca bu sayfada işlenir. Form verileri saklanmaz veya gönderilmez.</p>
+      <form novalidate autocomplete="off">
+        <label for="eposta">Örnek e-posta</label>
+        <input id="eposta" type="email" required placeholder="test@example.org">
+        <label for="mesaj">Mesajın</label>
+        <p id="sinir">En fazla 300 karakter yazabilirsin.</p>
+        <textarea id="mesaj" rows="3" required maxlength="300" aria-describedby="sinir"></textarea>
+        <button type="submit">Mesajı önizle</button>
+        <output id="sonuc" aria-live="polite"></output>
+      </form>
+    </section>
+  </main>
+  <footer>Barış Erçoban · GEP1316 Kodlama Okuryazarlığı</footer>
+  <script src="script.js"></script>
+</body>
+</html>
